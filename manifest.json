@@ -1,0 +1,9 @@
+{
+  "id": "kkk-linker",
+  "name": "KKK Linker",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Linki do numerów i zakresów KKK: wstawianie, masowe linkowanie, zakresy w KKK_zakresy i przywracanie kopii.",
+  "author": "local",
+  "isDesktopOnly": false
+}
